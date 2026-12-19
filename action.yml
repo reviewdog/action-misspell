@@ -42,7 +42,7 @@ inputs:
     default: 'false'
 runs:
   using: 'docker'
-  image: 'docker://ghcr.io/reviewdog/action-misspell:v1.31.1@sha256:2d1fb38810b62da3ebb0d0ccfd8977e31d6da367a96ce51c25f83ed8aec2a8bf'
+  image: 'docker://ghcr.io/reviewdog/action-misspell:v1.31.2@sha256:1a70faf827a2ce77b53b3ab4e4380937d267032954d255dff599a7212415635f'
 branding:
   icon: 'edit'
   color: 'gray-dark'
