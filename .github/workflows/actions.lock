@@ -5,7 +5,7 @@ version: 'v0.0.3'
 workflows:
     '.github/workflows/depup.yml':
         - 'actions/checkout@v7.0.1'
-        - 'peter-evans/create-pull-request@v8.1.6'
+        - 'peter-evans/create-pull-request@v8.1.7'
         - 'reviewdog/action-depup@v1.6.11'
     '.github/workflows/dockerimage.yml':
         - 'actions/checkout@v7.0.1'
@@ -38,9 +38,9 @@ dependencies:
         commit: 'sha1-faf6f474bcb6174125cfc569f0b2e24cbf03d496'
         owner_id: 3797062
         repo_id: 234927264
-    'peter-evans/create-pull-request@v8.1.6':
-        ref: 'v8.1.6'
-        commit: 'sha1-9f65713476493cc4f5e5936bffc153e912e103d6'
+    'peter-evans/create-pull-request@v8.1.7':
+        ref: 'v8.1.7'
+        commit: 'sha1-ed93a59139395e0bda6bede05b747788823fdab4'
         owner_id: 18365890
         repo_id: 197176365
     'reviewdog/action-depup@v1.6.11':
